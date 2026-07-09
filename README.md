@@ -1,4 +1,4 @@
-# Youtube Music Revanced (including forks like Morphe) builds releases
+# Youtube Music Morphe (including forks) builds releases
 Repository for the releases of Youtube Music Morphe builds compiled from Morphe Manager with custom branding for identification.
 
 > [!IMPORTANT]    
@@ -50,4 +50,10 @@ Some other projects of mine: -
 ---
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=driftywinds/ytm-builds&type=Date)](https://star-history.com/#driftywinds/ytm-builds&Date)
+<a href="https://www.star-history.com/?repos=driftywinds%2Fytm-builds&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=driftywinds/ytm-builds&type=date&theme=dark&legend=top-left&sealed_token=fWgXx9achl9oSQkF_6MwKP3Zk__G7As__CAhOd_BPlHcmdKLg60bdwt0w3DFMDhYiQvDvUEjdVWqZq0ODgx7vrWcY3t9Yt9g9yzH0OmxPsgMFJLiMnbk5w" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=driftywinds/ytm-builds&type=date&legend=top-left&sealed_token=fWgXx9achl9oSQkF_6MwKP3Zk__G7As__CAhOd_BPlHcmdKLg60bdwt0w3DFMDhYiQvDvUEjdVWqZq0ODgx7vrWcY3t9Yt9g9yzH0OmxPsgMFJLiMnbk5w" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=driftywinds/ytm-builds&type=date&legend=top-left&sealed_token=fWgXx9achl9oSQkF_6MwKP3Zk__G7As__CAhOd_BPlHcmdKLg60bdwt0w3DFMDhYiQvDvUEjdVWqZq0ODgx7vrWcY3t9Yt9g9yzH0OmxPsgMFJLiMnbk5w" />
+ </picture>
+</a>
