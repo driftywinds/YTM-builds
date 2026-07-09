@@ -11,9 +11,9 @@ Repository for the releases of Youtube Music Morphe builds compiled from Morphe 
 
 [![Downloads](https://img.shields.io/github/downloads/driftywinds/YTM-builds/total?style=for-the-badge)](https://img.shields.io/github/downloads/driftywinds/YTM-builds/total?style=for-the-badge) [![Latest Release Downloads](https://img.shields.io/github/downloads/driftywinds/YTM-builds/latest/total?style=for-the-badge)](https://img.shields.io/github/downloads/driftywinds/YTM-builds/latest/total?style=for-the-badge) 
 
-[<img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png"
+[<img src="https://raw.githubusercontent.com/driftywinds/driftywinds/refs/heads/main/Images/custom_badge_obtainium.png"
     alt="Get it on Obtanium"
-    height="75">](https://github.com/driftywinds/ytm-builds/releases)
+    height="75">](https://github.com/driftywinds/yt-builds/releases)
 &nbsp;&nbsp;&nbsp;
 [<img src="https://upload.wikimedia.org/wikipedia/commons/9/96/%22Get_it_on_F-droid%22_Badge.png"
     alt="Get it on F-Droid"
@@ -38,6 +38,10 @@ Some other projects of mine: -
 [<img src="https://stats.drifty.win/api/pin?username=driftywinds&repo=mixplorer-releases&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515"
     alt="MiXplorer Releases"
     height="120">](https://github.com/driftywinds/mixplorer-releases)
+&nbsp;
+[<img src="https://stats.drifty.win/api/pin?username=driftywinds&repo=instagram-builds&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515"
+    alt="Instagram Releases"
+    height="120">](https://github.com/driftywinds/instagram-builds)
 &nbsp;
 [<img src="https://stats.drifty.win/api/pin?username=driftywinds&repo=balatro-builds&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515"
     alt="Balatro builds"
